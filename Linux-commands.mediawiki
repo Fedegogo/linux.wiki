@@ -20,6 +20,7 @@ Name:   google.com
 Address: xxx.xxx.xxx.xxx
 ```
 ## 1.2. openssl
+
 ### 1.2.1. Show digital certifcate of a server
 
 ```
